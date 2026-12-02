@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "使用 OpenXML SDK（.NET）进行专业的 DOCX 文档创建、编辑与格式化。三条流水线：(A) 从零创建新文档，(B) 填充/编辑..."
+}
